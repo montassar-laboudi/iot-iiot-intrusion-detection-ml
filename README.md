@@ -459,11 +459,9 @@ Then run the notebooks in this order:
 
 ## Academic Report
 
-The full academic report is available in:
+The full academic report is available for download here:
 
-```text
-docs/PFA2_Final.pdf
-```
+[Download the PFA2 Final Report](docs/PFA2_Final.pdf)
 
 The report includes:
 
