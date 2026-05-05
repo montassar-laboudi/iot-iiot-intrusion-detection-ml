@@ -477,16 +477,6 @@ The report includes:
 - Results and discussion
 - Future work
 
-## Future Work
-
-Possible future improvements include:
-
-- Building a real-time IDS dashboard
-- Testing the system on live IoT/IIoT network traffic
-- Developing industry-specific intrusion detection models
-- Deploying the IDS in edge or cloud environments
-- Exploring federated learning for privacy-preserving IDS
-- Improving deep learning architectures for better efficiency
 
 ## License
 
